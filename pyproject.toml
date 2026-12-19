@@ -1,0 +1,39 @@
+
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "green-grid-data-platform"
+version = "0.1.0"
+description = "Local-first UK home decarbonisation and heat-pump deployment data platform"
+requires-python = ">=3.11,<3.13"
+
+dependencies = [
+    "dlt[duckdb]",
+    "duckdb",
+    "python-dotenv",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest",
+    "pytest-cov",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
+python_files = ["test_*.py"]
+python_functions = ["test_*"]
+
+[tool.coverage.run]
+source = ["green_grid"]
+branch = true
+
+[tool.coverage.report]
+show_missing = true
+skip_covered = false

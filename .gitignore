@@ -1,0 +1,160 @@
+
+# ============================================================
+# GreenGrid Energy
+# UK Home Decarbonisation and Heat Pump Deployment
+# Intelligence Platform
+# ============================================================
+
+
+# ============================================================
+# 1. Python virtual environments
+# ============================================================
+
+.venv/
+venv/
+env/
+ENV/
+
+
+# ============================================================
+# 2. Python bytecode and cache files
+# ============================================================
+
+__pycache__/
+*.py[cod]
+*$py.class
+
+
+# ============================================================
+# 3. Python packaging and build artifacts
+# ============================================================
+
+*.egg-info/
+.eggs/
+build/
+dist/
+
+
+# ============================================================
+# 4. Environment variables and credentials
+# ============================================================
+
+.env
+.env.*
+!.env.example
+
+secrets.toml
+credentials.json
+service-account*.json
+
+*.pem
+*.key
+*.pfx
+*.p12
+
+
+# ============================================================
+# 5. dlt configuration and pipeline working files
+# ============================================================
+
+**/.dlt/secrets.toml
+**/.dlt/pipelines/
+**/.dlt/.pipelines/
+
+# Generated dlt learning template
+/dlt-template/
+
+
+# ============================================================
+# 6. Local databases and database working files
+# ============================================================
+
+.duckdb/
+*.duckdb
+*.duckdb.wal
+*.duckdb.tmp/
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+*.sqlite
+*.sqlite3
+
+
+# ============================================================
+# 7. Generated data and experimental datasets
+# ============================================================
+
+/data/**
+
+# Preserve the data directory structure
+!/data/**/
+!/data/**/.gitkeep
+
+
+# ============================================================
+# 8. Testing and coverage artifacts
+# ============================================================
+
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+coverage.xml
+pytest-report.xml
+test-results/
+.tox/
+.nox/
+
+
+# ============================================================
+# 9. Code quality and type-checking caches
+# ============================================================
+
+.mypy_cache/
+.ruff_cache/
+.pytype/
+.pyre/
+
+
+# ============================================================
+# 10. Jupyter Notebook artifacts
+# ============================================================
+
+.ipynb_checkpoints/
+
+
+# ============================================================
+# 11. IDE and editor configuration
+# ============================================================
+
+.vscode/
+.idea/
+*.swp
+*.swo
+
+
+# ============================================================
+# 12. Logs and temporary files
+# ============================================================
+
+logs/
+*.log
+*.tmp
+*.bak
+tmp/
+temp/
+
+
+# ============================================================
+# 13. Operating system artifacts
+# ============================================================
+
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+
+# ============================================================
+# End of Git exclusion rules
+# ============================================================

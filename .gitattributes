@@ -1,0 +1,55 @@
+
+# ============================================================
+# GreenGrid Energy
+# Cross-platform Git file handling configuration
+# ============================================================
+
+# Normalise text files and use LF in the working directory
+* text=auto eol=lf
+
+# Python source files
+*.py text eol=lf
+
+# Configuration files
+*.toml text eol=lf
+*.json text eol=lf
+*.yaml text eol=lf
+*.yml text eol=lf
+*.ini text eol=lf
+*.cfg text eol=lf
+
+# Documentation
+*.md text eol=lf
+*.txt text eol=lf
+
+# Data engineering files
+*.sql text eol=lf
+*.csv text eol=lf
+*.ipynb text eol=lf
+
+# Shell and deployment scripts
+*.sh text eol=lf
+*.ps1 text eol=lf
+Dockerfile text eol=lf
+
+# Windows batch scripts
+*.bat text eol=crlf
+*.cmd text eol=crlf
+
+# Git and environment configuration
+.gitignore text eol=lf
+.gitattributes text eol=lf
+.env.example text eol=lf
+
+# Binary files
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.webp binary
+*.pdf binary
+*.zip binary
+*.parquet binary
+*.duckdb binary
+*.db binary
+*.xlsx binary
